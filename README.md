@@ -16,6 +16,8 @@
   <a href="https://writehumanly.net/research">Research</a>
 </p>
 
+[![Humanly homepage demo: writing, AI assistance, activity log, certificate, and sharing against the original painting background](artifacts/demos/homepage.gif)](https://raw.githubusercontent.com/WriteHumanly/Humanly/main/artifacts/demos/homepage.gif)
+
 ## Go beyond AI detection
 
 AI detectors see the final text. Humanly shows the work behind it: typing, edits, pastes, and AI assistance.
@@ -27,6 +29,8 @@ AI detectors see the final text. Humanly shows the work behind it: typing, edits
 ## Write on your terms
 
 Choose a familiar editor and decide how AI can help.
+
+[![Humanly setup showing the four AI policies, provider, model, and thinking controls](artifacts/images/setup.webp)](https://writehumanly.net/docs/setup)
 
 | Google Docs | Notion |
 | :---: | :---: |
@@ -42,7 +46,14 @@ Choose a familiar editor and decide how AI can help.
 
 Explore revisions, AI assistance, and writing activity in a shareable certificate.
 
+[![Humanly certificate statistics: typed, pasted, and AI-assisted text with process input](artifacts/images/certificate.jpg)](https://writehumanly.net/docs/certificate)
+
+<details>
+<summary>Watch the five-tab certificate tour</summary>
+
 [![Humanly certificate touring Overview, Statistics, Replay, Logs, and Credentials](artifacts/demos/certificate.gif)](https://raw.githubusercontent.com/WriteHumanly/Humanly/main/artifacts/demos/certificate.gif)
+
+</details>
 
 [Certificates →](https://writehumanly.net/docs/certificate#read-the-evidence) · [Process evidence →](https://writehumanly.net/docs/tracing)
 
@@ -53,6 +64,15 @@ Some words are worth sharing. Click **Share** on your certificate and turn yours
 <p align="center">
   <a href="https://raw.githubusercontent.com/WriteHumanly/Humanly/main/artifacts/demos/sharing.gif"><img src="artifacts/demos/sharing.gif" alt="Clicking Share on a Humanly certificate opens an animated writing card" width="900"></a>
 </p>
+
+<details>
+<summary>View the original writing-card example</summary>
+
+<p align="center">
+  <a href="https://writehumanly.net/docs/certificate#share-or-export"><img src="artifacts/demos/the-last-train.gif" alt="The Last Train, an animated Humanly writing card" width="720"></a>
+</p>
+
+</details>
 
 [Sharing guide →](https://writehumanly.net/docs/certificate#share-or-export)
 
@@ -77,6 +97,23 @@ Bringing Humanly to a course, research project, or institution? [Tell us about i
 </p>
 
 [Contribute docs, recipes, or feedback →](CONTRIBUTING.md)
+
+## Research
+
+If Humanly supports your work, please cite our [paper](https://arxiv.org/pdf/2607.21758).
+
+```bibtex
+@misc{zhu2026humanly,
+  title  = {Humanly: A Configurable and Traceable Environment
+            for Human-AI Collaborative Writing},
+  author = {Zhu, Shenzhe and Zhang, Haoqian and Yang, Xu and
+            Tang, Jingyu and Nian, Yi and Du, Xiaoxue and
+            Yang, Shu and Pentland, Alex and Baumann, Joachim
+            and Pei, Jiaxin},
+  year   = {2026},
+  url    = {https://arxiv.org/pdf/2607.21758}
+}
+```
 
 ---
 
