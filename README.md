@@ -20,7 +20,7 @@ Start instantly with Quick Write, or use the Dashboard’s two portals: write an
   <a href="https://writehumanly.net/research">Research</a>
 </p>
 
-[![Humanly homepage demo: writing, AI assistance, certificate, Download GIF, and an animated card posted on X, against the original painting background](artifacts/demos/homepage.gif)](https://raw.githubusercontent.com/WriteHumanly/Humanly/main/artifacts/demos/homepage.gif)
+[![Humanly homepage demo: writing, AI assistance, certificate, Share on X, and an animated writing-card post against the original painting background](artifacts/demos/homepage.gif)](https://raw.githubusercontent.com/WriteHumanly/Humanly/main/artifacts/demos/homepage.gif)
 
 ## News
 
