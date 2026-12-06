@@ -24,7 +24,8 @@ Start instantly with Quick Write, or use the Dashboard’s two portals: write an
 
 ## News
 
-- We’ve released [OpenHumanly](https://github.com/WriteHumanly/OpenHumanly), the open-source version of Humanly.
+- **2026-12-02** — We’ve released [OpenHumanly](https://github.com/WriteHumanly/OpenHumanly), the open-source version of Humanly.
+- **2026-07-23** — We’ve released our [official technical report](https://arxiv.org/abs/2607.21758).
 
 ## Go beyond AI detection
 
