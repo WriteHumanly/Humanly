@@ -20,7 +20,7 @@ Start instantly with Quick Write, or use the Dashboard’s two portals: write an
   <a href="https://writehumanly.net/research">Research</a>
 </p>
 
-[![Humanly homepage demo: writing, AI assistance, activity log, certificate, and sharing against the original painting background](artifacts/demos/homepage.gif)](https://raw.githubusercontent.com/WriteHumanly/Humanly/main/artifacts/demos/homepage.gif)
+[![Humanly homepage demo: writing, AI assistance, certificate, Download GIF, and an animated card posted on X, against the original painting background](artifacts/demos/homepage.gif)](https://raw.githubusercontent.com/WriteHumanly/Humanly/main/artifacts/demos/homepage.gif)
 
 ## News
 
@@ -28,15 +28,13 @@ Start instantly with Quick Write, or use the Dashboard’s two portals: write an
 
 ## Go beyond AI detection
 
-AI detectors see the final text. Humanly shows the work behind it: typing, edits, pastes, and AI assistance.
+AI detectors see the final text. Humanly shows the [work behind it](https://writehumanly.net/docs/tracing): typing, edits, pastes, and AI assistance.
 
 [![An AI-detector verdict beside Humanly's detailed, scrolling writing activity](artifacts/demos/process-evidence.webp)](https://raw.githubusercontent.com/WriteHumanly/Humanly/main/artifacts/demos/process-evidence.webp)
 
-[Explore event logging →](https://writehumanly.net/docs/tracing)
-
 ## Write on your terms
 
-Choose a familiar editor and decide how AI can help.
+Choose a familiar [editor](https://writehumanly.net/docs/dashboard/editor) and decide [how AI can help](https://writehumanly.net/docs/setup).
 
 [![Humanly setup showing the four AI policies, provider, model, and thinking controls](artifacts/images/setup.webp)](https://writehumanly.net/docs/setup)
 
@@ -48,37 +46,34 @@ Choose a familiar editor and decide how AI can help.
 | **Google Forms** | **OpenReview** |
 | [<img src="artifacts/images/editors/google-forms.webp" alt="Google Forms-style editor" width="380">](artifacts/images/editors/google-forms.webp) | [<img src="artifacts/images/editors/openreview.webp" alt="OpenReview-style editor" width="380">](artifacts/images/editors/openreview.webp) |
 
-[Environment setup →](https://writehumanly.net/docs/setup) · [Workspace guide →](https://writehumanly.net/docs/dashboard/editor)
-
 ## Show the work behind the words
 
-Explore revisions, AI assistance, and writing activity in a shareable certificate.
+Explore revisions, AI assistance, and [writing activity](https://writehumanly.net/docs/tracing) in a shareable [certificate](https://writehumanly.net/docs/certificate#read-the-evidence).
 
 [![Humanly certificate touring Overview, Statistics, Replay, Logs, and Credentials](artifacts/demos/certificate.gif)](https://raw.githubusercontent.com/WriteHumanly/Humanly/main/artifacts/demos/certificate.gif)
 
-[Certificates →](https://writehumanly.net/docs/certificate#read-the-evidence) · [Process evidence →](https://writehumanly.net/docs/tracing)
-
 ## Let people watch it take shape
 
-Some words are worth sharing. Click **Share** on your certificate and turn yours into an animated writing card.
+Some words are worth sharing. Click **Share** on your [certificate](https://writehumanly.net/docs/certificate#share-or-export) and turn yours into an animated writing card.
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/WriteHumanly/Humanly/main/artifacts/demos/sharing.gif"><img src="artifacts/demos/sharing.gif" alt="Clicking Share on a Humanly certificate opens an animated writing card" width="900"></a>
 </p>
 
+<details>
+<summary>View a writing-card example</summary>
+
 <p align="center">
   <a href="https://writehumanly.net/docs/certificate#share-or-export"><img src="artifacts/demos/the-last-train.gif" alt="The Last Train, an animated Humanly writing card" width="720"></a>
 </p>
 
-[Sharing guide →](https://writehumanly.net/docs/certificate#share-or-export)
+</details>
 
 ## Two portals, one Dashboard
 
-**Writer Portal** is for personal writing and assigned tasks. **Publisher Portal** lets you publish tasks, invite writers, and review submissions with their process evidence.
+**[Writer Portal](handbook/getting-started.md#humanly-dashboard)** is for personal writing and assigned tasks. **[Publisher Portal](handbook/publisher.md)** lets you publish tasks, invite writers, and review submissions with their process evidence.
 
 [![Humanly Dashboard's Writer and Publisher portals](artifacts/images/portals.webp)](https://app.writehumanly.net/)
-
-[Writer guide →](handbook/getting-started.md#humanly-dashboard) · [Publisher guide →](handbook/publisher.md)
 
 ## Start writing
 
