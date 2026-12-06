@@ -7,7 +7,7 @@
   </a>
 </p>
 
-<p align="center"><strong>A configurable, traceable workspace for human–AI collaborative writing.</strong></p>
+<p align="center"><strong>A configurable and traceable platform for human–AI collaborative writing.</strong></p>
 
 <p align="center">
   <a href="https://app.writehumanly.net/writer/quick-writing">Quick Write</a> ·
