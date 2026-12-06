@@ -29,13 +29,13 @@ Start instantly with Quick Write, or use the Dashboard’s two portals: write an
 
 ## Go beyond AI detection
 
-AI detectors see the final text. Humanly shows the [work behind it](https://writehumanly.net/docs/tracing): typing, edits, pastes, and AI assistance.
+AI detectors see the final text. Humanly shows the [work behind it](https://writehumanly.net/docs/log): typing, edits, pastes, and AI assistance.
 
 [![An AI-detector verdict beside Humanly's detailed, scrolling writing activity](artifacts/demos/process-evidence.webp)](https://raw.githubusercontent.com/WriteHumanly/Humanly/main/artifacts/demos/process-evidence.webp)
 
 ## Write on your terms
 
-Choose a familiar [editor](https://writehumanly.net/docs/dashboard/editor) and decide [how AI can help](https://writehumanly.net/docs/setup).
+Choose a familiar [editor](https://writehumanly.net/docs/editor) and decide [how AI can help](https://writehumanly.net/docs/setup).
 
 [![Humanly setup showing the four AI policies, provider, model, and thinking controls](artifacts/images/setup.webp)](https://writehumanly.net/docs/setup)
 
@@ -51,13 +51,13 @@ We offer a range of writing templates, so you can always find one that feels rig
 
 ## Show the work behind the words
 
-Explore revisions, AI assistance, and [writing activity](https://writehumanly.net/docs/tracing) in a shareable [certificate](https://writehumanly.net/docs/certificate#read-the-evidence).
+Explore revisions, AI assistance, and [writing activity](https://writehumanly.net/docs/log) in a shareable [certificate](https://writehumanly.net/docs/certificate#overview).
 
 [![Humanly certificate touring Overview, Statistics, Replay, Logs, and Credentials](artifacts/demos/certificate.gif)](https://raw.githubusercontent.com/WriteHumanly/Humanly/main/artifacts/demos/certificate.gif)
 
 ## Let people watch it take shape
 
-Some words are worth sharing. Click **Share** on your [certificate](https://writehumanly.net/docs/certificate#share-or-export) and turn yours into an animated writing card.
+Some words are worth sharing. Click **Share** on your [certificate](https://writehumanly.net/docs/certificate#sharing) and turn yours into an animated writing card.
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/WriteHumanly/Humanly/main/artifacts/demos/sharing.gif"><img src="artifacts/demos/sharing.gif" alt="Clicking Share on a Humanly certificate opens an animated writing card" width="900"></a>
@@ -67,7 +67,7 @@ Some words are worth sharing. Click **Share** on your [certificate](https://writ
 <summary>View a writing-card example</summary>
 
 <p align="center">
-  <a href="https://writehumanly.net/docs/certificate#share-or-export"><img src="artifacts/demos/the-last-train.gif" alt="The Last Train, an animated Humanly writing card" width="720"></a>
+  <a href="https://writehumanly.net/docs/certificate#sharing"><img src="artifacts/demos/the-last-train.gif" alt="The Last Train, an animated Humanly writing card" width="720"></a>
 </p>
 
 </details>
