@@ -7,7 +7,9 @@
   </a>
 </p>
 
-<p align="center"><strong>A configurable and traceable platform for human–AI collaborative writing.</strong></p>
+Humanly is a configurable and traceable platform for human–AI collaborative writing. It runs in your browser, lets you choose how AI can help, and records typing, edits, pastes, and AI assistance as you write. Explore your process in a certificate, or share it as an animated writing card. Start instantly with Quick Write, or use the Humanly Dashboard to manage your writing and tasks.
+
+**Learn more in the [official documentation](https://writehumanly.net/docs).**
 
 <p align="center">
   <a href="https://app.writehumanly.net/writer/quick-writing">Quick Write</a> ·
@@ -17,6 +19,10 @@
 </p>
 
 [![Humanly homepage demo: writing, AI assistance, activity log, certificate, and sharing against the original painting background](artifacts/demos/homepage.gif)](https://raw.githubusercontent.com/WriteHumanly/Humanly/main/artifacts/demos/homepage.gif)
+
+## News
+
+- We’ve released [OpenHumanly](https://github.com/WriteHumanly/OpenHumanly), the open-source version of Humanly.
 
 ## Go beyond AI detection
 
@@ -46,14 +52,7 @@ Choose a familiar editor and decide how AI can help.
 
 Explore revisions, AI assistance, and writing activity in a shareable certificate.
 
-[![Humanly certificate statistics: typed, pasted, and AI-assisted text with process input](artifacts/images/certificate.jpg)](https://writehumanly.net/docs/certificate)
-
-<details>
-<summary>Watch the five-tab certificate tour</summary>
-
 [![Humanly certificate touring Overview, Statistics, Replay, Logs, and Credentials](artifacts/demos/certificate.gif)](https://raw.githubusercontent.com/WriteHumanly/Humanly/main/artifacts/demos/certificate.gif)
-
-</details>
 
 [Certificates →](https://writehumanly.net/docs/certificate#read-the-evidence) · [Process evidence →](https://writehumanly.net/docs/tracing)
 
@@ -65,14 +64,9 @@ Some words are worth sharing. Click **Share** on your certificate and turn yours
   <a href="https://raw.githubusercontent.com/WriteHumanly/Humanly/main/artifacts/demos/sharing.gif"><img src="artifacts/demos/sharing.gif" alt="Clicking Share on a Humanly certificate opens an animated writing card" width="900"></a>
 </p>
 
-<details>
-<summary>View the original writing-card example</summary>
-
 <p align="center">
   <a href="https://writehumanly.net/docs/certificate#share-or-export"><img src="artifacts/demos/the-last-train.gif" alt="The Last Train, an animated Humanly writing card" width="720"></a>
 </p>
-
-</details>
 
 [Sharing guide →](https://writehumanly.net/docs/certificate#share-or-export)
 
@@ -114,7 +108,3 @@ If Humanly supports your work, please cite our [paper](https://arxiv.org/pdf/260
   url    = {https://arxiv.org/pdf/2607.21758}
 }
 ```
-
----
-
-Public guides and examples for the proprietary hosted Humanly service. Looking for the self-hosted open-source project? Visit [OpenHumanly](https://github.com/WriteHumanly/OpenHumanly).

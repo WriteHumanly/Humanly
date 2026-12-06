@@ -32,6 +32,6 @@ The reference paper shown in the review workspace is [Attention Is All You Need]
 
 [![The Last Train animated writing card](demos/the-last-train.gif)](the-last-train.md)
 
-Open an image to inspect the interface at full size. Editor screenshots are 2880 × 2000. The process-evidence animation, certificate GIF, and sharing GIF are 2600 × 1440 at 25 frames per second, with 20-, 12-, and 16-second loops respectively. The complete homepage demo retains its original composition and runs for about 42 seconds. The standalone writing-card GIF is 1200 × 780 at 25 frames per second and loops in about 18 seconds; its text is included in the [story page](the-last-train.md).
+Open an image to inspect the interface at full size. Editor screenshots are 2880 × 2000. The process-evidence animation is 2600 × 1440 with a 20-second loop. The certificate GIF is 2560 × 1512 and the sharing GIF is 2160 × 1672, with 12- and 16-second loops. Both show the native interface and complete three-dot window chrome without an outer painting. The complete homepage demo retains its original painting and composition at 2600 × 1440 and runs for about 42 seconds. All animations run at 25 frames per second. The standalone writing-card GIF is 1200 × 780 and loops in about 18 seconds; its text is included in the [story page](the-last-train.md).
 
 These assets document the current Humanly Cloud experience; availability may differ from the release currently served to your workspace. The pencil and product imagery are Humanly brand materials; see [repository rights](../LICENSE.md).
