@@ -39,6 +39,8 @@ Choose a familiar [editor](https://writehumanly.net/docs/dashboard/editor) and d
 
 [![Humanly setup showing the four AI policies, provider, model, and thinking controls](artifacts/images/setup.webp)](https://writehumanly.net/docs/setup)
 
+We offer a range of writing templates, so you can always find one that feels right for you.
+
 | Google Docs | Notion |
 | :---: | :---: |
 | [<img src="artifacts/images/editors/google-docs.webp" alt="Google Docs-style editor" width="380">](artifacts/images/editors/google-docs.webp) | [<img src="artifacts/images/editors/notion.webp" alt="Notion-style editor" width="380">](artifacts/images/editors/notion.webp) |
