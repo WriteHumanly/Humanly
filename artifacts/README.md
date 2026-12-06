@@ -8,6 +8,7 @@ A small collection of product screenshots, the homepage demo, and an animated wr
 | --- | --- |
 | [Process evidence](demos/process-evidence.webp) | An AI-detector verdict beside Humanly's scrolling, fine-grained writing activity. |
 | [Six editor templates](../README.md#write-on-your-terms) | Google Docs, Notion, Medium, HackMD, Google Forms, and OpenReview. |
+| [Writer and Publisher portals](images/portals.webp) | The Dashboard's two roles: writing and assigned tasks, or task publishing and submission review. |
 | [Certificate tour](demos/certificate.gif) | Overview, Statistics, Replay, Logs, and Credentials. |
 | [Share a writing card](demos/sharing.gif) | The Share entry point and native animated card replay. |
 | [Homepage demo](demos/homepage.gif) | The complete native writing-to-sharing animation with its original painting background. |
