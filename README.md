@@ -7,7 +7,9 @@
   </a>
 </p>
 
-Humanly is a configurable and traceable platform for human–AI collaborative writing. It runs in your browser, lets you choose how AI can help, and records typing, edits, pastes, and AI assistance as you write. Explore your process in a certificate, or share it as an animated writing card. Start instantly with Quick Write, or use the Humanly Dashboard to manage your writing and tasks.
+Humanly is a configurable and traceable platform for human–AI collaborative writing. It runs in your browser, lets you choose how AI can help, and records typing, edits, pastes, and AI assistance as you write. Explore your process in a certificate, or share it as an animated writing card.
+
+Start instantly with Quick Write, or use the Dashboard’s two portals: write and complete assigned tasks in the **Writer Portal**, or publish tasks, invite writers, and review submissions in the **Publisher Portal**.
 
 **Learn more in the [official documentation](https://writehumanly.net/docs).**
 
@@ -70,10 +72,18 @@ Some words are worth sharing. Click **Share** on your certificate and turn yours
 
 [Sharing guide →](https://writehumanly.net/docs/certificate#share-or-export)
 
+## Two portals, one Dashboard
+
+**Writer Portal** is for personal writing and assigned tasks. **Publisher Portal** lets you publish tasks, invite writers, and review submissions with their process evidence.
+
+[![Humanly Dashboard's Writer and Publisher portals](artifacts/images/portals.webp)](https://app.writehumanly.net/)
+
+[Writer guide →](handbook/getting-started.md#humanly-dashboard) · [Publisher guide →](handbook/publisher.md)
+
 ## Start writing
 
 - [**Quick Write**](https://app.writehumanly.net/writer/quick-writing) — start a piece without signing in.
-- [**Humanly Dashboard**](https://app.writehumanly.net/) — manage personal writing, assigned tasks, and submissions in the Writer and Publisher portals.
+- [**Humanly Dashboard**](https://app.writehumanly.net/) — use Writer Portal for personal writing and assigned tasks, or Publisher Portal to publish tasks, invite writers, and review submissions.
 
 [Handbook](handbook/README.md) · [Recipes](recipes/README.md) · [Paper](https://arxiv.org/abs/2607.21758) · [Feedback](https://github.com/WriteHumanly/Humanly/issues/new/choose)
 
