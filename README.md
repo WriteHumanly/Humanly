@@ -7,6 +7,21 @@
   </a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/WriteHumanly/Humanly/stargazers"><img src="https://img.shields.io/github/stars/WriteHumanly/Humanly?style=flat&amp;logo=github&amp;label=Stars&amp;color=77786e" alt="GitHub stars"></a>
+  <a href="https://writehumanly.net/"><img src="https://img.shields.io/badge/Humanly-Web%20app-7d8574?style=flat" alt="Humanly web app"></a>
+  <a href="https://writehumanly.net/docs"><img src="https://img.shields.io/badge/Docs-Read%20online-77786e?style=flat" alt="Documentation"></a>
+  <a href="https://arxiv.org/abs/2607.21758"><img src="https://img.shields.io/badge/arXiv-2607.21758-b16b7f?style=flat&amp;logo=arxiv" alt="arXiv paper 2607.21758"></a>
+</p>
+
+<p align="center">
+  <strong>English</strong> ·
+  <a href="README.zh-CN.md">简体中文</a> ·
+  <a href="README.ja.md">日本語</a> ·
+  <a href="README.es.md">Español</a> ·
+  <a href="README.fr.md">Français</a>
+</p>
+
 Humanly is a configurable and traceable platform for human–AI collaborative writing. It runs in your browser, lets you choose how AI can help, and records typing, edits, pastes, and AI assistance as you write. Explore your process in a certificate, or share it as an animated writing card.
 
 **Learn more in the [official documentation](https://writehumanly.net/docs).**
