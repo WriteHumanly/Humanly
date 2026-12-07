@@ -9,8 +9,6 @@
 
 Humanly is a configurable and traceable platform for human–AI collaborative writing. It runs in your browser, lets you choose how AI can help, and records typing, edits, pastes, and AI assistance as you write. Explore your process in a certificate, or share it as an animated writing card.
 
-Start instantly with Quick Write, or use the Dashboard’s two portals: write and complete assigned tasks in the **Writer Portal**, or publish tasks, invite writers, and review submissions in the **Publisher Portal**.
-
 **Learn more in the [official documentation](https://writehumanly.net/docs).**
 
 <p align="center">
