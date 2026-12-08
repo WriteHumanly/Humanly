@@ -32,7 +32,7 @@ Humanly is a configurable and traceable platform for human–AI collaborative wr
   <a href="https://writehumanly.net/research">Research</a>
 </p>
 
-[![Humanly homepage demo: writing, AI assistance, certificate, Share on X, and an animated writing-card post against the original painting background](artifacts/demos/homepage.gif)](https://raw.githubusercontent.com/WriteHumanly/Humanly/main/artifacts/demos/homepage.gif)
+[![Humanly guided demo: camera closeups of writing, AI edits, activity history, certificate statistics, and writing-card copy feedback against the original painting background](artifacts/demos/homepage.gif)](https://raw.githubusercontent.com/WriteHumanly/Humanly/main/artifacts/demos/homepage.gif)
 
 ## News
 

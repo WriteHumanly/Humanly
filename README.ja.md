@@ -33,7 +33,7 @@ Humanly は、人と AI の共同執筆のための、設定可能で過程を�
   <a href="https://writehumanly.net/research">研究</a>
 </p>
 
-[![元の絵画を背景に、執筆、AI の支援、証明書、X への共有、動くライティングカードの投稿を紹介する Humanly のデモ](artifacts/demos/homepage.gif)](https://raw.githubusercontent.com/WriteHumanly/Humanly/main/artifacts/demos/homepage.gif)
+[![元の絵画を背景に、カメラのクローズアップで執筆、AI の編集、活動履歴、証明書の統計、ライティングカードのコピー完了を紹介する Humanly のデモ](artifacts/demos/homepage.gif)](https://raw.githubusercontent.com/WriteHumanly/Humanly/main/artifacts/demos/homepage.gif)
 
 ## ニュース
 
