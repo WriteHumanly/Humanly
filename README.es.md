@@ -33,7 +33,7 @@ Humanly es una plataforma configurable y trazable para la escritura colaborativa
   <a href="https://writehumanly.net/research">Investigación</a>
 </p>
 
-[![Demostración de Humanly con escritura, ayuda de la IA, certificado, compartir en X y una publicación con tarjeta animada sobre el fondo pictórico original](artifacts/demos/homepage.gif)](https://raw.githubusercontent.com/WriteHumanly/Humanly/main/artifacts/demos/homepage.gif)
+[![Demostración guiada de Humanly con primeros planos de escritura, ediciones de IA, historial de actividad, estadísticas del certificado y confirmación de copia de la tarjeta sobre el fondo pictórico original](artifacts/demos/homepage.gif)](https://raw.githubusercontent.com/WriteHumanly/Humanly/main/artifacts/demos/homepage.gif)
 
 ## Novedades
 
