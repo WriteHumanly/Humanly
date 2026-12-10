@@ -30,7 +30,9 @@ Humanly は、人と AI の共同執筆のための、設定可能で過程を�
   <a href="https://app.writehumanly.net/writer/quick-writing">Quick Write</a> ·
   <a href="https://app.writehumanly.net/">Dashboard</a> ·
   <a href="https://writehumanly.net/docs">ドキュメント</a> ·
-  <a href="https://writehumanly.net/research">研究</a>
+  <a href="https://writehumanly.net/research">研究</a> ·
+  <a href="https://x.com/Usehumanly">X (@Usehumanly)</a> ·
+  <a href="https://www.linkedin.com/company/usehumanly">LinkedIn</a>
 </p>
 
 [![元の絵画を背景に、カメラのクローズアップで執筆、AI の編集、活動履歴、証明書の統計、ライティングカードのコピー完了を紹介する Humanly のデモ](artifacts/demos/homepage.gif)](https://raw.githubusercontent.com/WriteHumanly/Humanly/main/artifacts/demos/homepage.gif)

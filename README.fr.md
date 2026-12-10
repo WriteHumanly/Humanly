@@ -30,7 +30,9 @@ Humanly est une plateforme configurable et traçable pour l’écriture collabor
   <a href="https://app.writehumanly.net/writer/quick-writing">Quick Write</a> ·
   <a href="https://app.writehumanly.net/">Dashboard</a> ·
   <a href="https://writehumanly.net/docs">Documentation</a> ·
-  <a href="https://writehumanly.net/research">Recherche</a>
+  <a href="https://writehumanly.net/research">Recherche</a> ·
+  <a href="https://x.com/Usehumanly">X (@Usehumanly)</a> ·
+  <a href="https://www.linkedin.com/company/usehumanly">LinkedIn</a>
 </p>
 
 [![Démonstration guidée de Humanly : écriture, modifications par l’IA, historique d’activité, statistiques du certificat et confirmation de copie de la carte, sur le fond pictural d’origine](artifacts/demos/homepage.gif)](https://raw.githubusercontent.com/WriteHumanly/Humanly/main/artifacts/demos/homepage.gif)

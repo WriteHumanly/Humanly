@@ -30,7 +30,9 @@ Humanly 是一个可配置、可追溯的人机协同写作平台。它直接运
   <a href="https://app.writehumanly.net/writer/quick-writing">Quick Write</a> ·
   <a href="https://app.writehumanly.net/">Dashboard</a> ·
   <a href="https://writehumanly.net/docs">文档</a> ·
-  <a href="https://writehumanly.net/research">研究</a>
+  <a href="https://writehumanly.net/research">研究</a> ·
+  <a href="https://x.com/Usehumanly">X (@Usehumanly)</a> ·
+  <a href="https://www.linkedin.com/company/usehumanly">LinkedIn</a>
 </p>
 
 [![Humanly 镜头引导演示：在原画作背景下展示写作、AI 修改、活动记录、证书统计和写作卡片复制成功提示](artifacts/demos/homepage.gif)](https://raw.githubusercontent.com/WriteHumanly/Humanly/main/artifacts/demos/homepage.gif)
