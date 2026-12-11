@@ -121,12 +121,8 @@ If Humanly supports your work, please cite our [paper](https://arxiv.org/pdf/260
 
 ```bibtex
 @misc{zhu2026humanly,
-  title  = {Humanly: A Configurable and Traceable Environment
-            for Human-AI Collaborative Writing},
-  author = {Zhu, Shenzhe and Zhang, Haoqian and Yang, Xu and
-            Tang, Jingyu and Nian, Yi and Du, Xiaoxue and
-            Yang, Shu and Pentland, Alex and Baumann, Joachim
-            and Pei, Jiaxin},
+  title  = {Humanly: A Configurable and Traceable Environment for Human-AI Collaborative Writing},
+  author = {Zhu, Shenzhe and Zhang, Haoqian and Yang, Xu and Tang, Jingyu and Nian, Yi and Du, Xiaoxue and Yang, Shu and Pentland, Alex and Baumann, Joachim and Pei, Jiaxin},
   year   = {2026},
   url    = {https://arxiv.org/pdf/2607.21758}
 }
