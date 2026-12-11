@@ -12,6 +12,8 @@
   <a href="https://writehumanly.net/"><img src="https://img.shields.io/badge/Humanly-Web%20app-687b6c?style=flat&amp;labelColor=62625e" alt="Humanly web app"></a>
   <a href="https://writehumanly.net/docs"><img src="https://img.shields.io/badge/Docs-Read%20online-7e6f89?style=flat&amp;labelColor=62625e" alt="Documentation"></a>
   <a href="https://arxiv.org/abs/2607.21758"><img src="https://img.shields.io/badge/arXiv-2607.21758-966b61?style=flat&amp;labelColor=62625e&amp;logo=arxiv" alt="arXiv paper 2607.21758"></a>
+  <a href="https://x.com/Usehumanly"><img src="https://img.shields.io/badge/X-%40Usehumanly-333333?style=flat&amp;labelColor=62625e&amp;logo=x&amp;logoColor=white" alt="Humanly on X (@Usehumanly)"></a>
+  <a href="https://www.linkedin.com/company/usehumanly"><img src="https://img.shields.io/badge/LinkedIn-Humanly-0a66c2?style=flat&amp;labelColor=62625e" alt="Humanly on LinkedIn"></a>
 </p>
 
 <p align="center">
