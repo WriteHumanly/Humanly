@@ -30,7 +30,6 @@ Humanly is a configurable and traceable platform for human–AI collaborative wr
 <p align="center">
   <a href="https://app.writehumanly.net/writer/quick-writing">Quick Write</a> ·
   <a href="https://app.writehumanly.net/">Dashboard</a> ·
-  <a href="https://writehumanly.net/docs">Docs</a> ·
   <a href="https://writehumanly.net/research">Research</a> ·
   <a href="https://x.com/Usehumanly">X (@Usehumanly)</a> ·
   <a href="https://www.linkedin.com/company/usehumanly">LinkedIn</a>
