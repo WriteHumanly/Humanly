@@ -6,7 +6,7 @@ Develop an argument in your own words, then bring AI into the part of the work w
 
 ## Choose the setup
 
-Open [Humanly Dashboard](https://app.writehumanly.net/) with invitation access and create a **Personal Writing**. Use the Google Docs or Notion editor, whichever feels familiar. Configure the AI policy during setup.
+Open [Humanly Dashboard](https://app.writehumanly.net/) with invitation access and create a **Personal Writing**. Use Humanly Docs or Humotion, whichever feels familiar. Configure the AI policy during setup.
 
 Choose the AI access that fits your intention:
 

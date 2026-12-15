@@ -6,7 +6,7 @@ Move from reading a paper to a review with specific claims, questions, and suppo
 
 ## Set up the reading environment
 
-Open [Humanly Dashboard](https://app.writehumanly.net/) with invitation access. For an independent review, create a **Personal Writing** and choose Google Docs, Notion, or OpenReview. For an assigned review, open the task from **Writer → Enrolled Tasks**; its organizer selects the template and policy.
+Open [Humanly Dashboard](https://app.writehumanly.net/) with invitation access. For an independent review, create a **Personal Writing** and choose Humanly Docs, Humotion, or Humanly Review. For an assigned review, open the task from **Writer → Enrolled Tasks**; its organizer selects the template and policy.
 
 For Personal Writing, add the paper as a PDF resource during setup. Choose **Read Only** if you want AI to discuss the paper without reading your developing review. For an assigned review, use the resources and AI policy provided by the organizer.
 

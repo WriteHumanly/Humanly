@@ -6,7 +6,7 @@ Give a class, workshop, or research group a shared brief and a consistent writin
 
 ## Prepare the task
 
-Open [Humanly Dashboard](https://app.writehumanly.net/) using invitation access, switch to **Publisher**, and create a task. Choose an editor template that suits the assignment. A Google Docs-style essay works for an argument; Google Forms fits structured responses; an OpenReview template fits peer review. Medium and HackMD are useful for other publishing and Markdown workflows.
+Open [Humanly Dashboard](https://app.writehumanly.net/) using invitation access, switch to **Publisher**, and create a task. Choose an editor template that suits the assignment. Use Humanly Docs for an essay, Humanly Forms for structured responses, or Humanly Review for peer review.
 
 Set the instructions, length and timing requirements, paste rules, and AI policy together. For a workshop focused on participants' arguments, **Polish Only** allows language help while preserving the meaning of their selected text. Choose **None** when the exercise calls for writing without AI.
 
