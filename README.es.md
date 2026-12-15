@@ -54,15 +54,17 @@ Elige un [editor](https://writehumanly.net/docs/editor) que te resulte familiar 
 
 [![Configuración de Humanly con las cuatro políticas de IA, proveedor, modelo y opciones de razonamiento](artifacts/images/setup.webp)](https://writehumanly.net/docs/setup)
 
-Ofrecemos distintas plantillas de escritura para que encuentres una que se adapte a ti.
+En el panel puedes elegir entre ocho editores. Quick Write ofrece Humanly Docs y Humotion.
 
-| Google Docs | Notion |
+| Humanly Docs | Humotion |
 | :---: | :---: |
-| [<img src="artifacts/images/editors/google-docs.webp" alt="Editor estilo Google Docs" width="380">](artifacts/images/editors/google-docs.webp) | [<img src="artifacts/images/editors/notion.webp" alt="Editor estilo Notion" width="380">](artifacts/images/editors/notion.webp) |
-| **Medium** | **HackMD** |
-| [<img src="artifacts/images/editors/medium.webp" alt="Editor estilo Medium" width="380">](artifacts/images/editors/medium.webp) | [<img src="artifacts/images/editors/hackmd.webp" alt="Editor estilo HackMD" width="380">](artifacts/images/editors/hackmd.webp) |
-| **Google Forms** | **OpenReview** |
-| [<img src="artifacts/images/editors/google-forms.webp" alt="Editor estilo Google Forms" width="380">](artifacts/images/editors/google-forms.webp) | [<img src="artifacts/images/editors/openreview.webp" alt="Editor estilo OpenReview" width="380">](artifacts/images/editors/openreview.webp) |
+| [<img src="artifacts/images/editors/google-docs.webp" alt="Borrador con notas de entrevistas en el panel de recursos" width="380">](artifacts/images/editors/google-docs.webp) | [<img src="artifacts/images/editors/notion.webp" alt="Plan de investigación con títulos, una lista y el chat de IA" width="380">](artifacts/images/editors/notion.webp) |
+| **Humanly Review** | **HumanlyMD** |
+| [<img src="artifacts/images/editors/openreview.webp" alt="Campos de evaluación por pares con el informe adjunto" width="380">](artifacts/images/editors/openreview.webp) | [<img src="artifacts/images/editors/hackmd.webp" alt="Markdown y vista previa en paralelo" width="380">](artifacts/images/editors/hackmd.webp) |
+| **Humansidian** | **Humanly Word** |
+| [<img src="artifacts/images/editors/obsidian.webp" alt="Notas en Markdown con un esquema de secciones" width="380">](artifacts/images/editors/obsidian.webp) | [<img src="artifacts/images/editors/word.webp" alt="Informe con cinta de formato y archivos de referencia" width="380">](artifacts/images/editors/word.webp) |
+| **Humanly Forms** | **Humanly Blog** |
+| [<img src="artifacts/images/editors/google-forms.webp" alt="Encuesta con instrucciones en el panel de recursos" width="380">](artifacts/images/editors/google-forms.webp) | [<img src="artifacts/images/editors/medium.webp" alt="Entrada de blog con sugerencias del chat de IA" width="380">](artifacts/images/editors/medium.webp) |
 
 ## Muestra el trabajo detrás de las palabras
 

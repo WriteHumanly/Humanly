@@ -11,7 +11,7 @@ Publisher Portal is the task owner's side of Humanly Dashboard. Use it to give w
 Start in [Humanly Dashboard](https://app.writehumanly.net/) and open Publisher Portal. Create a writing task, then work through its setup:
 
 1. **Basics:** name the task, describe the writing goal, and attach relevant PDF, Markdown, or text materials.
-2. **Editor Template:** choose the format writers will use. A document editor suits an essay; OpenReview and Google Forms provide structured response fields.
+2. **Editor Template:** choose the format writers will use. A document editor suits an essay; Humanly Review and Humanly Forms provide structured response fields.
 3. **AI policy:** select the assistant's permissions, provider, model, and any custom instruction.
 4. **Writing policy:** set clipboard and resource access, length requirements, and timing controls.
 5. **Anomaly detectors:** choose the behavior checks to include with the process evidence.

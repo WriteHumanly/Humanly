@@ -10,7 +10,7 @@ Available features and entry points depend on the current release and your acces
 
 ### Quick Write
 
-Quick Write is the lightweight route. Open the [Humanly homepage](https://writehumanly.net/) and choose Quick Write when offered. Choose Google Docs or Notion, then start writing without signing in. You can rename the writing, inspect its activity, connect AI assistance, and generate a certificate.
+Quick Write is the lightweight route. Open the [Humanly homepage](https://writehumanly.net/) and choose Quick Write when offered. Choose Humanly Docs or Humotion, then start writing without signing in. You can rename the writing, inspect its activity, connect AI assistance, and generate a certificate.
 
 A Quick Write draft stays with its browser tab. Refreshing keeps it; closing the tab or returning home clears the draft. Generate a certificate before leaving if you want to preserve the writing and its evidence. Generated certificates remain available and include publicly visible text and edit history.
 

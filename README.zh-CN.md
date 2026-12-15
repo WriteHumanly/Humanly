@@ -54,15 +54,17 @@ AI 检测器看到的是最终文本。Humanly 展示[文字背后的过程](htt
 
 [![Humanly 设置界面，展示四种 AI 策略、供应商、模型与思考强度选项](artifacts/images/setup.webp)](https://writehumanly.net/docs/setup)
 
-我们提供多种写作模板，总有一种适合你。
+工作台提供八种编辑器。使用 Quick Write 时，你可以选择 Humanly Docs 或 Humotion。
 
-| Google Docs | Notion |
+| Humanly Docs | Humotion |
 | :---: | :---: |
-| [<img src="artifacts/images/editors/google-docs.webp" alt="Google Docs 风格编辑器" width="380">](artifacts/images/editors/google-docs.webp) | [<img src="artifacts/images/editors/notion.webp" alt="Notion 风格编辑器" width="380">](artifacts/images/editors/notion.webp) |
-| **Medium** | **HackMD** |
-| [<img src="artifacts/images/editors/medium.webp" alt="Medium 风格编辑器" width="380">](artifacts/images/editors/medium.webp) | [<img src="artifacts/images/editors/hackmd.webp" alt="HackMD 风格编辑器" width="380">](artifacts/images/editors/hackmd.webp) |
-| **Google Forms** | **OpenReview** |
-| [<img src="artifacts/images/editors/google-forms.webp" alt="Google Forms 风格编辑器" width="380">](artifacts/images/editors/google-forms.webp) | [<img src="artifacts/images/editors/openreview.webp" alt="OpenReview 风格编辑器" width="380">](artifacts/images/editors/openreview.webp) |
+| [<img src="artifacts/images/editors/google-docs.webp" alt="分页文稿，左侧资源面板列出采访笔记" width="380">](artifacts/images/editors/google-docs.webp) | [<img src="artifacts/images/editors/notion.webp" alt="带有小标题和清单的调研计划，右侧是 AI 对话" width="380">](artifacts/images/editors/notion.webp) |
+| **Humanly Review** | **HumanlyMD** |
+| [<img src="artifacts/images/editors/openreview.webp" alt="同行评审表单及所附的技术报告" width="380">](artifacts/images/editors/openreview.webp) | [<img src="artifacts/images/editors/hackmd.webp" alt="并排显示的 Markdown 原文与实时预览" width="380">](artifacts/images/editors/hackmd.webp) |
+| **Humansidian** | **Humanly Word** |
+| [<img src="artifacts/images/editors/obsidian.webp" alt="带章节大纲的 Markdown 笔记" width="380">](artifacts/images/editors/obsidian.webp) | [<img src="artifacts/images/editors/word.webp" alt="带格式工具栏和参考资料的报告" width="380">](artifacts/images/editors/word.webp) |
+| **Humanly Forms** | **Humanly Blog** |
+| [<img src="artifacts/images/editors/google-forms.webp" alt="问卷题目和资源面板中的作答说明" width="380">](artifacts/images/editors/google-forms.webp) | [<img src="artifacts/images/editors/medium.webp" alt="博客文章和 AI 对话中的修改建议" width="380">](artifacts/images/editors/medium.webp) |
 
 ## 让文字背后的付出被看见
 

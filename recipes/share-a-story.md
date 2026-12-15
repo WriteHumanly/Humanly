@@ -6,7 +6,7 @@ An animated card can show readers a story taking shape: a sentence arriving, a w
 
 ## Write something worth watching
 
-Open [Humanly](https://writehumanly.net/) and choose **Quick Write**. Pick Google Docs or Notion and start writing. You can work on your own or connect a model through Agent Chat. For a writing environment with a specific AI policy, create a Personal Writing in Dashboard instead.
+Open [Humanly](https://writehumanly.net/) and choose **Quick Write**. Pick Humanly Docs or Humotion and start writing. You can work on your own or connect a model through AI Chat. For a writing environment with a specific AI policy, create a Personal Writing in Dashboard instead.
 
 Try this brief:
 

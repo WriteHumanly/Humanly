@@ -54,15 +54,17 @@ AI 検出ツールが見るのは完成した文章です。Humanly は、入力
 
 [![4 つの AI ポリシー、プロバイダー、モデル、思考設定を示す Humanly の設定画面](artifacts/images/setup.webp)](https://writehumanly.net/docs/setup)
 
-さまざまな執筆テンプレートから、自分に合うものを見つけられます。
+ダッシュボードでは 8 種類のエディターから選べます。Quick Write では Humanly Docs と Humotion が使えます。
 
-| Google Docs | Notion |
+| Humanly Docs | Humotion |
 | :---: | :---: |
-| [<img src="artifacts/images/editors/google-docs.webp" alt="Google Docs 風エディター" width="380">](artifacts/images/editors/google-docs.webp) | [<img src="artifacts/images/editors/notion.webp" alt="Notion 風エディター" width="380">](artifacts/images/editors/notion.webp) |
-| **Medium** | **HackMD** |
-| [<img src="artifacts/images/editors/medium.webp" alt="Medium 風エディター" width="380">](artifacts/images/editors/medium.webp) | [<img src="artifacts/images/editors/hackmd.webp" alt="HackMD 風エディター" width="380">](artifacts/images/editors/hackmd.webp) |
-| **Google Forms** | **OpenReview** |
-| [<img src="artifacts/images/editors/google-forms.webp" alt="Google Forms 風エディター" width="380">](artifacts/images/editors/google-forms.webp) | [<img src="artifacts/images/editors/openreview.webp" alt="OpenReview 風エディター" width="380">](artifacts/images/editors/openreview.webp) |
+| [<img src="artifacts/images/editors/google-docs.webp" alt="原稿の横に取材メモを表示した画面" width="380">](artifacts/images/editors/google-docs.webp) | [<img src="artifacts/images/editors/notion.webp" alt="見出しと箇条書きのある調査計画と AI チャット" width="380">](artifacts/images/editors/notion.webp) |
+| **Humanly Review** | **HumanlyMD** |
+| [<img src="artifacts/images/editors/openreview.webp" alt="査読フォームと添付された報告書" width="380">](artifacts/images/editors/openreview.webp) | [<img src="artifacts/images/editors/hackmd.webp" alt="Markdown の原文とプレビューを並べた画面" width="380">](artifacts/images/editors/hackmd.webp) |
+| **Humansidian** | **Humanly Word** |
+| [<img src="artifacts/images/editors/obsidian.webp" alt="アウトライン付きの Markdown ノート" width="380">](artifacts/images/editors/obsidian.webp) | [<img src="artifacts/images/editors/word.webp" alt="書式設定リボンと参考資料を表示したレポート" width="380">](artifacts/images/editors/word.webp) |
+| **Humanly Forms** | **Humanly Blog** |
+| [<img src="artifacts/images/editors/google-forms.webp" alt="設問と回答方法を並べたアンケート" width="380">](artifacts/images/editors/google-forms.webp) | [<img src="artifacts/images/editors/medium.webp" alt="AI チャットの提案を表示したブログ記事" width="380">](artifacts/images/editors/medium.webp) |
 
 ## 文章に至るまでの取り組みを伝える
 
